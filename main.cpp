@@ -1,3 +1,4 @@
+//running on ubuntu locally and genuse server
 #include <iostream>
 
 using namespace std;
