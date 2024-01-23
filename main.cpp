@@ -10,8 +10,7 @@ int main(int argc, char *argv[]) {
     for(int i = num; i >= 1; i--) {
         cout << i << endl;
     }
-    cout << argv[2];
-    cout << ", it is time for data structures." << endl;
+    cout << argv[2] << ", it is time for data structures." << endl;
 
     return 0;
 }
