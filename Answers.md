@@ -1,8 +1,8 @@
 # Assignment 1: Answers
 
-Your Name:
+Your Name: Harley Trae Gribble
 
-I did this work by myself and I did not use AI tools: [your initials]
+I did this work by myself and I did not use AI tools: [HTG]
 
 Used free extension
 [ N/A ] 24 hrs or [ N/A ] 48 hrs
@@ -15,7 +15,18 @@ Used free extension
 
 Copy and paste your program's output here:
 ```
-# here goes your output
+Hello!
+10
+9
+8
+7
+6
+5
+4
+3
+2
+1
+Trae, it is time for data structures.
 ```
 
 Once you have added `output.png` to the repository, the screenshot will show up here:
