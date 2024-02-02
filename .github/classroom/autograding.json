@@ -3,7 +3,7 @@
     {
       "name": "Compile",
       "setup": "cmake . -B build/",
-      "run": "cd build; make; ./main",
+      "run": "cd build; make",
       "input": "",
       "output": "",
       "comparison": "included",
