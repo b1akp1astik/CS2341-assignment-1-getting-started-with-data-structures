@@ -6,6 +6,6 @@ set(CMAKE_VERBOSE_MAKEFILE ON)
 add_compile_options(-Wall -Wextra -pedantic)
 
 # executables
-add_executable(main main.cpp)
+add_executable(countdown main.cpp)
 
 set(CMAKE_VERBOSE_MAKEFILE OFF)
